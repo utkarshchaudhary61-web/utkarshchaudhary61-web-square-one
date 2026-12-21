@@ -1,0 +1,10 @@
+The following python packages are required for my chess bot to work properly inside Jupyter Notebook.
+
+python-chess
+numpy
+pandas
+scipy
+scikit-learn
+lightgbm
+catboost
+matplotlib
